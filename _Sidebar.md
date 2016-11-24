@@ -1,4 +1,5 @@
 [[Home]]
+[[Install]]
 
 Commands:
 - [[fw command]]
