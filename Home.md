@@ -3,10 +3,17 @@
 
 ## Content
 
-`kulenv` introduces number of commands and alias:
+Sets colored console invitation with current git branch name (when inside project)
 
+introduces number of commands and alias:
 - [[fw command]] is recursive grep
 - [[fws command]] same as `fw` but for C source only
 - [[tg command]] generates C-tags
 - [[glog command]] prints beautified git log commit tree
 
+Configure `vim` editor:
+
+- Apply indenting for C language
+- Print line numbers
+- Highlight search
+- Bautify status line
