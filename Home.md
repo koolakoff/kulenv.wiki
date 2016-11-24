@@ -1,23 +1,12 @@
 ## Overview
 **kulenv** - is a set of Linux environment configurations intended for simplify development process. kulenv includes config of bash console environment and vim editor oriented for Git-based development process  
 
-## Commands
-kulenv introduces number of alias and bash commands:
+## Content
 
-### fw
+`kulenv` introduces number of commands and alias:
 
-Find Word - it is recursive grep that looks for regexp
-
-Syntax:
-
-    fw <regexpp>
-
-Example:
-
-    fw Hello
-    fw "\<mach-this-word\>"
-
-### fws
-
-Same as `fw`, but search only into C source and header files
+- [[fw command]] is recursive grep
+- [[fws command]] same as `fw` but for C source only
+- [[tg command]] generates C-tags
+- [[glog command]] prints beautified git log commit tree
 
