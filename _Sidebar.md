@@ -1,4 +1,6 @@
-[[commands:|Home]]
+[[Home]]
+
+Commands:
 - [[fw command]]
 - [[fws command]]
 - [[tg command]]
