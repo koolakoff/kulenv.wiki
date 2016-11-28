@@ -4,7 +4,7 @@
 
 [[Vim config]]
 
-Commands:
+Bash Commands:
 - [[fw command]]
 - [[fws command]]
 - [[tg command]]
