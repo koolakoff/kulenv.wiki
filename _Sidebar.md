@@ -2,6 +2,8 @@
 
 [[Install]]
 
+[[Vim config]]
+
 Commands:
 - [[fw command]]
 - [[fws command]]
